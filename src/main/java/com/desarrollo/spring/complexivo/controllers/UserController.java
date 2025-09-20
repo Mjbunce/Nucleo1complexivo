@@ -22,7 +22,7 @@ public class UserController {
         if(authentication != null && authentication.isAuthenticated()) {
             return "redirect:/";
         }
-        return "register";
+        return "auth/register";
     }
 
     @PostMapping("/register")
